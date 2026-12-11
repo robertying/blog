@@ -89,6 +89,7 @@ jobs:
           expect 301 /resume
           expect 404 /posts/missing
           expect 200 "/_next/image?url=%2Fimages%2Fningbo.jpg&w=640&q=75"
+          expect 400 "/_next/image?url=%2Fimages%2Fningbo.jpg&w=3840&q=75"
       - if: github.event_name == 'push'
         uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
         with:
