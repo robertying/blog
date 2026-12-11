@@ -16,7 +16,14 @@ import imageSize from "lib/rehype-image-size";
 const production = { Fragment: prod.Fragment, jsx: prod.jsx, jsxs: prod.jsxs };
 
 const components = {
-  img: (props) => <Image {...props} alt={props.alt!} />,
+  // Post images fill the content column (max-w-2xl): let the browser pick a width from that.
+  img: (props) => (
+    <Image
+      {...props}
+      alt={props.alt!}
+      sizes="(min-width: 42rem) 42rem, 100vw"
+    />
+  ),
   a: (props) =>
     props.href && isAbsoluteUrl(props.href) ? (
       <Link {...props} target="_blank" rel="noopener noreferrer" />
