@@ -5,10 +5,7 @@ export interface DateProps {
   dateString: string;
 }
 
-const Date: React.FC<React.PropsWithChildren<DateProps>> = ({
-  className,
-  dateString,
-}) => {
+const Date: React.FC<React.PropsWithChildren<DateProps>> = ({ className, dateString }) => {
   return (
     <time className={className} dateTime={dateString}>
       {/* Format the calendar date as written. Parsing the full timestamp would

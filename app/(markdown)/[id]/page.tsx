@@ -16,9 +16,7 @@ export async function generateMetadata(props: {
   };
 }
 
-const OtherPage: React.FC<{ params: Promise<{ id: string }> }> = async (
-  props,
-) => {
+const OtherPage: React.FC<{ params: Promise<{ id: string }> }> = async (props) => {
   const params = await props.params;
 
   const { id } = params;

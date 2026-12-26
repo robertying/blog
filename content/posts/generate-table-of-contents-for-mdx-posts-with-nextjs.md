@@ -43,12 +43,8 @@ const withPlugins = require("next-compose-plugins");
 
 const withMDX = require("@next/mdx")({
   options: {
-    remarkPlugins: [
-      /* some plugins */
-    ],
-    rehypePlugins: [
-      /* some plugins */
-    ],
+    remarkPlugins: [/* some plugins */],
+    rehypePlugins: [/* some plugins */],
   },
   extension: /\.mdx?$/,
 });

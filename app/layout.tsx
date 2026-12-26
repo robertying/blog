@@ -23,18 +23,12 @@ export const metadata = {
 const RootLayout: React.FC<React.PropsWithChildren> = ({ children }) => {
   return (
     <html lang="en">
-      <body
-        data-color-mode="auto"
-        data-light-theme="light"
-        data-dark-theme="dark_dimmed"
-      >
+      <body data-color-mode="auto" data-light-theme="light" data-dark-theme="dark_dimmed">
         <div className="max-w-2xl mx-auto px-6 my-12">
           {children}
           <footer className="text-xs mt-16 flex! flex-col space-y-4 items-center">
             <Link
-              href={
-                "https://creativecommons.org/licenses/by-nc-sa/4.0/" as Route
-              }
+              href={"https://creativecommons.org/licenses/by-nc-sa/4.0/" as Route}
               target="_blank"
               rel="license noopener noreferrer"
             >
