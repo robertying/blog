@@ -13,10 +13,7 @@ const HomePage: React.FC = async () => {
             {title}
           </Link>
           <p>{description}</p>
-          <Date
-            className="text-gray-600 dark:text-gray-400 text-sm"
-            dateString={date}
-          />
+          <Date className="text-gray-600 dark:text-gray-400 text-sm" dateString={date} />
         </li>
       ))}
     </ul>

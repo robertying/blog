@@ -35,11 +35,7 @@ export default function rehypeImageSize({ dir }: { dir: string }) {
         }
         // Runs at build time only; the ignore comment keeps Turbopack from
         // tracing the whole project into the standalone output.
-        const file = path.join(
-          /* turbopackIgnore: true */ process.cwd(),
-          dir,
-          src,
-        );
+        const file = path.join(/* turbopackIgnore: true */ process.cwd(), dir, src);
         const { width, height } = await sharp(file).metadata();
         properties.width = width;
         properties.height = height;

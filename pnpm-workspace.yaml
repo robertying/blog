@@ -1,5 +1,4 @@
 allowBuilds:
   sharp: true
-  unrs-resolver: true
 # minimumReleaseAge is left at pnpm's default (skip versions under a day old);
 # setting it to 0 turns that protection off.
